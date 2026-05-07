@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Gallery</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+        background: #f4f6fb;
+        font-family: Gill Sans;
+        }
+
+        .navbar {
+            background: #2661cf;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .nav-link.active {
+            font-weight: bold;
+        }
+
+        .main-container {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+        margin-top: 40px;
+        margin-bottom: 40px;
+        }
+
+        h1 {
+        color: #060c34;
+        font-weight: 700;
+        margin-bottom: 10px;
+        }
+
+        .subtitle {
+        color: #555;
+        margin-bottom: 40px;
+        }
+
+        .gallery-card {
+        margin-bottom: 35px;
+        text-align: center;
+        }
+
+        .gallery-image {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 5px solid #000b5e;
+        box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        transition: 0.3s;
+        }
+
+        .gallery-image:hover {
+        transform: scale(1.02);
+        }
+
+        .image-caption {
+        margin-top: 12px;
+        font-size: 18px;
+        color: #222;
+        font-weight: 500;
+        }
+
+        footer {
+        text-align: center;
+        padding: 20px;
+        color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="homebutton.png" alt="Logo" width="100" height="50" class="d-inline-block align-text-top">
+    </a>
+
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="attendance.html">Attendance</a></li>
+            <li class="nav-item"><a class="nav-link" href="classlist.html">Classmates</a></li>
+            <li class="nav-item"><a class="nav-link active" href="officers.html">Officers</a></li>
+            <li class="nav-item"><a class="nav-link" href="photos.html">Photos</a></li>
+        </ul>
+    </div>
+</nav>
+<br><br>
+
+<div class="container">
+
+    <div class="main-container">
+
+        <div class="text-center">
+        <h1>Class Gallery</h1>
+        <p class="subtitle">
+            Memories and moments from our school activities and experiences.
+        </p>
+        </div>
+
+        <div class="row">
+
+        <!-- IMAGE 1 -->
+        <div class="col-md-6 gallery-card">
+            <img src="TEACHERSDAY.webp" alt="Teacher's Day" class="gallery-image">
+            <p class="image-caption">Teachers' Day Celebration</p>
+        </div>
+
+        <!-- IMAGE 2 -->
+        <div class="col-md-6 gallery-card">
+            <img src="foodfair.jpg" alt="Food Fair" class="gallery-image">
+            <p class="image-caption">Food Fair and Mini Mart</p>
+        </div>
+
+        <!-- IMAGE 3 -->
+        <div class="col-md-6 gallery-card">
+            <img src="saja.webp" alt="Saja Boys" class="gallery-image">
+            <p class="image-caption">Halloween</p>
+        </div>
+
+        <!-- IMAGE 4 -->
+        <div class="col-md-6 gallery-card">
+            <img src="swapmeet.JPG" alt="Swap Meet" class="gallery-image">
+            <p class="image-caption">Swap Meet</p>
+        </div>
+
+        <!-- IMAGE 5 -->
+        <div class="col-md-6 gallery-card">
+            <img src="viva.JPG" alt="Intrams" class="gallery-image">
+            <p class="image-caption">Intramurals</p>
+        </div>
+
+        <!-- IMAGE 6 -->
+        <div class="col-md-6 gallery-card">
+            <img src="sir gab.JPG" alt="Math-Sci Week" class="gallery-image">
+            <p class="image-caption">Math-Sci Week</p>
+        </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>ICT10 Project | AY 2025–2026</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
